@@ -1,0 +1,7 @@
+.godot/
+/android/
+/builds/
+android_plugin/build/
+android_plugin/.gradle/
+*.tmp
+android_plugin/.kotlin/
